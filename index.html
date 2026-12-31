@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>A New Year wish for you</title>
+<meta name="claude:search" content="A romantic animated New Year 2027 love letter. Open a wax-sealed envelope to see rose petals, a moonlit sky, polaroid photos, a message and music.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;1,500&family=Parisienne&family=Playfair+Display:ital,wght@0,600;1,500&display=swap">
+<style>
+/* moonlit rose garden: one centred column, sections fade up */
+:root{color-scheme:dark;--night:#140714;--wine:#4a1230;--rose:#f2a7b8;--blush:#ffe4e8;--gold:#e9c98a;--ink:#5a2036;
+--script:'Parisienne',cursive;--serif:'Lora',Georgia,serif;--title:'Playfair Display',Georgia,serif}
+html,body{height:100%}
+body{background:radial-gradient(120% 80% at 50% 0%,var(--wine),var(--night) 70%) var(--night);color:var(--blush);font-family:var(--serif);overflow:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+.moon{position:fixed;top:1%;right:6%;width:40px;height:40px;border-radius:50%;box-shadow:-10px 6px 0 0 var(--blush);transform:rotate(-12deg);filter:drop-shadow(0 0 18px var(--rose));opacity:.85}
+main{position:relative;height:100%;overflow-y:auto;box-sizing:border-box;padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));text-align:center}
+section{min-height:100%;max-width:440px;margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px}
+h1,h2,p,figure{margin:0}
+h1{font:italic 500 27px var(--title)}
+h2{font:400 clamp(52px,15vw,78px)/1.1 var(--script);color:var(--gold);text-shadow:0 0 28px #f2a7b866;text-wrap:balance}
+.small{font-size:19px;font-style:italic;color:var(--rose)}
+#env{position:relative;width:min(76vw,300px);aspect-ratio:3/2;border:0;padding:0;cursor:pointer;background:var(--blush);border-radius:10px;box-shadow:0 24px 60px #0009,0 0 50px #f2a7b840;animation:float 3s ease-in-out infinite;perspective:600px}
+#env i{position:absolute;inset:0;border-radius:10px}
+.fold{background:linear-gradient(#f6cdd6,#efbcc8);clip-path:polygon(0 100%,50% 46%,100% 100%)}
+.flap{background:linear-gradient(#e9a9b9,#f3c3cd);clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .7s}
+.seal{position:absolute;left:50%;top:58%;width:62px;height:62px;margin:-31px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#c23b5c,#7d1533);color:var(--gold);display:grid;place-items:center;font:italic 500 19px var(--title);box-shadow:0 4px 10px #0006;transition:opacity .3s}
+#env.go .flap{transform:rotateX(180deg)}#env.go .seal{opacity:0}
+#env:focus-visible,#more:focus-visible{outline:2px solid var(--gold);outline-offset:6px}
+@keyframes float{50%{translate:0 -12px}}
+.rise{animation:rise 1.2s ease both}
+@keyframes rise{from{opacity:.001;transform:translateY(30px)}}
+.rule{color:var(--gold);letter-spacing:.6em;font-size:14px}
+#year{font:600 clamp(68px,22vw,116px)/1.15 var(--title);letter-spacing:.04em;font-variant-numeric:lining-nums;background:linear-gradient(100deg,#b98a4a,#fff0c8 40%,#e9c98a 60%,#b98a4a);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:-200% 0}}
+.frame{position:relative;width:min(72vw,280px);padding:12px 12px 10px;background:#fffaf6;color:var(--ink);border-radius:4px;rotate:-3deg;box-shadow:12px 14px 0 -2px #e9b8c2,0 26px 50px #0008}
+#gallery{display:flex;flex-direction:column;align-items:center;gap:34px;width:100%}
+.frame img,#ph{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.frame:nth-child(even){rotate:3deg}
+#ph{display:grid;place-items:center;background:linear-gradient(160deg,#6d1f45,#d9788f);color:var(--blush);font:400 64px var(--script)}
+figcaption{font:400 30px var(--script);padding-top:6px}
+.letter{padding:28px 24px;border:1px solid #e9c98a66;border-radius:200px 200px 18px 18px;background:#ffffff0d;backdrop-filter:blur(6px);padding-top:64px}
+#msg{font-size:18px;line-height:1.8;font-style:italic}
+#more{font:italic 500 20px var(--serif);color:var(--ink);background:var(--blush);border:0;border-radius:99px;padding:12px 28px;cursor:pointer}
+#secret{font:400 38px/1.3 var(--script);color:var(--rose)}
+#from{white-space:pre-line;font:400 34px var(--script);color:var(--gold)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<script>
+/* ✏️✏️✏️  EDIT ONLY THIS PART  ✏️✏️✏️ */
+const HER_NAME  = "Achumol";
+const FROM_NAME = "Mohammed Saeed";
+const MESSAGE   = "My Asna Fathima, another year is beginning and you are still my favourite part of life. Thank you for your love, your patience and every little moment. In 2027, I want more laughs, more memories and more of us.";
+const SECRET    = "In every year that comes, I would still choose you.";
+const CAPTION   = "you & me";
+
+/* 📷 PHOTOS: name them photo1, photo2, photo3 ... and keep them in the
+   SAME FOLDER as this page. Up to 10 are found automatically. */
+const PHOTOS = ["photo1","photo2","photo3","photo4","photo5",
+                "photo6","photo7","photo8","photo9","photo10"];
+
+/* 🎵 SONG: put your MP3 in the same folder and write its name here. */
+const SONG = "song.mp3";
+/* ✏️✏️✏️  STOP EDITING HERE  ✏️✏️✏️ */
+</script>
+<div class="moon" aria-hidden="true"></div>
+<main>
+<section id="intro">
+<h1>A little letter, only for you</h1>
+<h2 id="her1"></h2>
+<button id="env" aria-label="Open your letter"><i class="fold"></i><i class="flap"></i><span class="seal">S&amp;A</span></button>
+<p class="small">Touch the seal to open</p>
+</section>
+<section id="card" hidden>
+<p class="small rise">Happy New Year</p>
+<h2 class="rise">My <span id="her2"></span></h2>
+<div id="year">2027</div>
+<p class="small" id="count"></p>
+<div class="rule" aria-hidden="true">♥ ♥ ♥</div>
+<div id="gallery"><figure class="frame"><div id="ph">S ♥ A</div><figcaption></figcaption></figure></div>
+<div class="letter rise"><p id="msg"></p></div>
+<button id="more">One more thing…</button>
+<p id="secret" aria-live="polite"></p>
+<p id="from"></p>
+</section>
+</main>
+<canvas id="sky" aria-hidden="true"></canvas>
+<script>
+const $=id=>document.getElementById(id),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+$('her1').textContent=$('her2').textContent=HER_NAME;$('msg').textContent=MESSAGE;$('from').textContent='Forever yours,\n'+FROM_NAME;
+// finds each photo whatever its type, then shows all of them
+const EXT=['','.jpg','.jpeg','.png','.webp','.JPG','.JPEG','.PNG','.jpg.jpg','.jpeg.jpg','.png.png'];
+const find=name=>new Promise(res=>{let n=0;const next=()=>{if(n>=EXT.length)return res(null);const src=name+EXT[n++],i=new Image();i.onload=()=>res(src);i.onerror=next;i.src=src};next()});
+function frame(src){const f=document.createElement('figure');f.className='frame';const i=document.createElement('img');i.src=src;i.alt='A memory of us';f.append(i,document.createElement('figcaption'));return f}
+document.querySelector('figcaption').textContent=CAPTION;
+Promise.all(PHOTOS.map(find)).then(list=>{const found=list.filter(Boolean);if(!found.length)return;const g=$('gallery');g.replaceChildren(...found.map(frame));g.lastChild.lastChild.textContent=CAPTION});
+function count(){const s=Math.floor((new Date(2027,0,1)-new Date())/1000);const z=n=>String(n).padStart(2,'0');
+$('count').textContent=s>0?`${Math.floor(s/3600)}h ${z(Math.floor(s/60)%60)}m ${z(s%60)}s until our new year`:'Our new year has begun'}
+count();setInterval(count,1000);
+const c=$('sky'),g=c.getContext('2d');let W,H;
+function size(){const d=devicePixelRatio||1;W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;g.setTransform(d,0,0,d,0,0)}
+addEventListener('resize',size);size();
+const R=Math.random;
+const petals=Array.from({length:22},()=>({x:R(),y:R(),s:5+R()*8,v:.0005+R()*.0008,a:R()*6}));
+const glow=Array.from({length:60},()=>({x:R(),y:R(),r:.6+R()*1.6,a:R()*6}));
+let open=false,sparks=[];
+function draw(t){g.clearRect(0,0,W,H);
+for(const f of glow){g.globalAlpha=.25+.35*(1+Math.sin(t/900+f.a));g.fillStyle='#ffe2b0';g.beginPath();g.arc(f.x*W,f.y*H+Math.sin(t/1800+f.a)*8,f.r,0,7);g.fill()}
+for(const p of petals){if(!calm){p.y+=p.v;if(p.y>1.05){p.y=-.05;p.x=R()}}
+g.save();g.translate(p.x*W+Math.sin(t/1200+p.a)*28,p.y*H);g.rotate(t/1600+p.a);g.scale(1,.35+.65*Math.abs(Math.sin(t/800+p.a)));
+g.globalAlpha=open?.7:.45;g.fillStyle=p.a>3?'#c8385f':'#ee8aa2';g.beginPath();g.moveTo(0,p.s);g.bezierCurveTo(-p.s*1.4,0,-p.s*.6,-p.s,0,-p.s*.5);g.bezierCurveTo(p.s*.6,-p.s,p.s*1.4,0,0,p.s);g.fill();g.restore()}
+for(const s of sparks){s.x+=s.vx;s.y+=s.vy;s.vy+=.02;s.l-=.012;g.globalAlpha=Math.max(s.l,0);g.fillStyle=s.c;g.beginPath();g.arc(s.x,s.y,2.2,0,7);g.fill()}
+sparks=sparks.filter(s=>s.l>0);g.globalAlpha=1;requestAnimationFrame(draw)}
+requestAnimationFrame(draw);
+function burst(x,y){if(calm)return;const col=['#f2a7b8','#e9c98a','#fff0f4'][R()*3|0];for(let i=0;i<50;i++){const a=R()*6.283,v=R()*3.2;sparks.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,c:col})}}
+function musicBox(){try{const a=new (window.AudioContext||window.webkitAudioContext)();const tune=[392,494,587,784,370,440,587,740,330,392,494,659,262,330,392,523];let n=0;
+const play=()=>{const o=a.createOscillator(),v=a.createGain(),s=a.currentTime;o.type='sine';o.frequency.value=tune[n++%16];v.gain.setValueAtTime(.001,s);v.gain.linearRampToValueAtTime(.14,s+.03);v.gain.exponentialRampToValueAtTime(.001,s+1.6);o.connect(v).connect(a.destination);o.start(s);o.stop(s+1.7)};play();setInterval(play,450)}catch(e){}}
+const song=new Audio(SONG);song.loop=true;
+$('env').onclick=()=>{if(open)return;open=true;$('env').classList.add('go');song.play().catch(musicBox);
+setTimeout(()=>{$('intro').hidden=true;$('card').hidden=false;for(let i=0;i<5;i++)setTimeout(()=>burst(W*(.15+R()*.7),H*(.12+R()*.35)),i*450)},calm?0:900)};
+$('more').onclick=()=>{$('secret').textContent=SECRET;$('more').hidden=true;burst(W*.5,H*.55);burst(W*.25,H*.4);burst(W*.75,H*.4);setTimeout(()=>$('from').scrollIntoView({behavior:'smooth',block:'end'}),100)};
+</script>
+
+</body>
+</html>
