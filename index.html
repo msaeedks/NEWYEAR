@@ -40,6 +40,7 @@ h2{font:400 clamp(52px,15vw,78px)/1.1 var(--script);color:var(--gold);text-shado
 .frame{position:relative;width:min(72vw,280px);padding:12px 12px 10px;background:#fffaf6;color:var(--ink);border-radius:4px;rotate:-3deg;box-shadow:12px 14px 0 -2px #e9b8c2,0 26px 50px #0008}
 #gallery{display:flex;flex-direction:column;align-items:center;gap:34px;width:100%}
 .frame img,#ph{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.frame img{aspect-ratio:auto;height:auto}
 .frame:nth-child(even){rotate:3deg}
 #ph{display:grid;place-items:center;background:linear-gradient(160deg,#6d1f45,#d9788f);color:var(--blush);font:400 64px var(--script)}
 figcaption{font:400 30px var(--script);padding-top:6px}
@@ -60,8 +61,7 @@ const CAPTION   = "you & me";
 
 /* 📷 PHOTOS: name them photo1, photo2, photo3 ... and keep them in the
    SAME FOLDER as this page. Up to 10 are found automatically. */
-const PHOTOS = ["photo1","photo2","photo3","photo4","photo5",
-                "photo6","photo7","photo8","photo9","photo10"];
+const PHOTOS = ["photo1","photo2","photo3"];
 
 /* 🎵 SONG: put your MP3 in the same folder and write its name here. */
 const SONG = "song.mp3";
